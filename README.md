@@ -48,7 +48,7 @@ A Korean-first, link-verified roadmap for learning machine learning, split by di
 
 **🟢 처음**
 
-- 🟢 · 6시간 · [AI For Everyone — Andrew Ng (Coursera)](https://www.coursera.org/learn/ai-for-everyone) · 비개발자를 위한 AI 입문. 코딩 없음, 청강 무료
+- 🟢 · 6시간 · [AI For Everyone — Andrew Ng (Coursera)](https://www.coursera.org/learn/ai-for-everyone) · 비개발자를 위한 AI 입문. 코딩 없음 · 💳 유료 구독(일부 강의 무료 미리보기, 재정 지원 신청 가능)
 - 🟢 · 15시간 · [Elements of AI — 헬싱키대](https://www.elementsofai.com/) · 수학·코딩 없이 AI 원리를 배우는 무료 온라인 코스
 - 🟢 · 3시간 · [3Blue1Brown — Neural Networks](https://www.3blue1brown.com/topics/neural-networks) · 신경망이 숫자를 알아보는 과정을 애니메이션으로
 - 🟢 · 10분 · [TensorFlow Playground](https://playground.tensorflow.org/) · 브라우저에서 신경망을 직접 만져 보기. 버튼만 눌러도 감이 옴
@@ -72,7 +72,7 @@ A Korean-first, link-verified roadmap for learning machine learning, split by di
 
 **🟠 중급 — ML 수학 제대로**
 
-- 🟠 · 40시간 · [Mathematics for ML and Data Science — DeepLearning.AI (Coursera)](https://www.coursera.org/specializations/mathematics-for-machine-learning-and-data-science) · ML용 선형대수·미적분·확률을 파이썬 실습과 함께
+- 🟠 · 40시간 · [Mathematics for ML and Data Science — DeepLearning.AI (Coursera)](https://www.coursera.org/specializations/mathematics-for-machine-learning-and-data-science) · ML용 선형대수·미적분·확률을 파이썬 실습과 함께 · 💳 유료 구독(재정 지원 신청 가능)
 - 🟠 · 40시간 · [MIT 18.06 Linear Algebra — Gilbert Strang](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) · 선형대수의 전설적인 강의 (무료)
 - 🟠 · 40시간 · [MIT 6.041 Probabilistic Systems Analysis (OCW)](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/) · 확률론 명강의. 강의 영상·문제·풀이 무료
 
@@ -114,7 +114,7 @@ A Korean-first, link-verified roadmap for learning machine learning, split by di
 
 **🟠 중급 — 원리와 평가**
 
-- 🟠 · 60시간 · [Machine Learning Specialization — Andrew Ng (Coursera)](https://www.coursera.org/specializations/machine-learning-introduction) · 가장 유명한 ML 입문 강의의 최신판 (청강 가능)
+- 🟠 · 60시간 · [Machine Learning Specialization — Andrew Ng (Coursera)](https://www.coursera.org/specializations/machine-learning-introduction) · 가장 유명한 ML 입문 강의의 최신판 · 💳 유료 구독(재정 지원 신청 가능)
 - 🟠 · 40시간 · [An Introduction to Statistical Learning (ISLP, 무료)](https://www.statlearning.com/) · 통계적 학습의 정석 교과서. 파이썬판·강의 영상 무료
 - 🟠 · 60시간 · [핸즈온 머신러닝 3판 — 한국어 예제 코드](https://github.com/rickiepark/handson-ml3) · 사이킷런·케라스로 ML 전반을 다루는 베스트셀러 실습
 - 🟠 · 참고용 · [scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html) · 알고리즘별 설명과 예제가 있는 최고의 실전 레퍼런스
